@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/backend/src/main/resources/schema.sql" value="0d8c83a5-1f6b-4c55-87c0-0417fb8f85b5" />
+  </component>
+</project>

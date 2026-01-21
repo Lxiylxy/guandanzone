@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a9821e92-8181-414a-882e-3b409a14698c" name="更改" comment="尽力debug了！">
+      <change beforePath="$PROJECT_DIR$/guandanzone/backend/src/main/java/com/guandan/game/model/GameRoom.java" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/backend/src/main/java/com/guandan/game/model/GameRoom.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/backend/src/main/java/com/guandan/game/service/AIService.java" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/backend/src/main/java/com/guandan/game/service/AIService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/backend/src/main/java/com/guandan/game/service/GameLogicService.java" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/backend/src/main/java/com/guandan/game/service/GameLogicService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/backend/src/main/java/com/guandan/game/websocket/GameWebSocketServer.java" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/backend/src/main/java/com/guandan/game/websocket/GameWebSocketServer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/backend/src/main/java/com/guandan/service/GameReferee.java" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/backend/src/main/java/com/guandan/service/GameReferee.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/backend/src/main/java/com/guandan/service/GameService.java" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/backend/src/main/java/com/guandan/service/GameService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/backend/src/main/java/com/guandan/util/HandAnalyzer.java" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/backend/src/main/java/com/guandan/util/HandAnalyzer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/backend/src/main/java/com/guandan/util/HandAnalyzerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/backend/src/main/java/com/guandan/util/HandAnalyzerTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/game/config/GameWebSocketConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/game/config/GameWebSocketConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/game/model/GameRoom.java" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/game/model/GameRoom.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/game/service/AIService.java" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/game/service/AIService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/game/service/GameLogicService.java" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/game/service/GameLogicService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/game/websocket/GameWebSocketServer.java" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/game/websocket/GameWebSocketServer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/mapper/UserStatsMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/mapper/UserStatsMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/service/GameRecordService.java" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/service/GameRecordService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/service/GameReferee.java" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/service/GameReferee.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/service/GameService.java" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/service/GameService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/service/PlayerService.java" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/service/PlayerService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/util/HandAnalyzer.java" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/util/HandAnalyzer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/vo/PlayerGameRecordVO.java" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/java/com/guandan/vo/PlayerGameRecordVO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/resources/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/resources/mapper/UserStatsMapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/guandanzone-new/backend/src/main/resources/mapper/UserStatsMapper.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/guandanzone/guandanzone-new/frontend/src/views/BattleView.vue" beforeDir="false" afterPath="$PROJECT_DIR$/guandanzone/guandanzone-new/frontend/src/views/BattleView.vue" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/guandanzone" />
+  </component>
+  <component name="PackageJsonUpdateNotifier">
+    <dismissed value="$PROJECT_DIR$/frontend/package.json" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="38NELJDmmrSuSWNtMGi8tPh6NNw" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Maven.guandan-backend [clean].executor": "Run",
+    "Maven.guandan-backend [compile].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/guandanzone-master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "npm.dev.executor": "Run",
+    "project.structure.last.edited": "项目",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "to.speed.mode.migration.done": "true",
+    "ts.external.directory.path": "D:\\java\\IntelliJ IDEA 2025.2.3\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "ChangesTree.GroupingKeys": [
+      "directory",
+      "module",
+      "repository"
+    ],
+    "DatabaseDriversLRU": [
+      "mysql"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\java\javacode\vue\Login+Battle\frontend\src\fonts" />
+    </key>
+  </component>
+  <component name="RunManager" selected="npm.dev">
+    <configuration name="GuadanApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="guandan-backend" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.guandan.GuadanApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="dev" type="js.build_tools.npm" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/frontend/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="dev" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.26830.84" />
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-IU-252.26830.84" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="a9821e92-8181-414a-882e-3b409a14698c" name="更改" comment="" />
+      <created>1768631571534</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1768631571534</updated>
+      <workItem from="1768631573157" duration="30000" />
+      <workItem from="1768640836056" duration="22598000" />
+      <workItem from="1768722023261" duration="7820000" />
+      <workItem from="1768736333714" duration="62000" />
+      <workItem from="1768745520362" duration="1894000" />
+      <workItem from="1768874789566" duration="3131000" />
+      <workItem from="1768900299197" duration="3300000" />
+      <workItem from="1768903648536" duration="637000" />
+      <workItem from="1768904881234" duration="4711000" />
+      <workItem from="1768916930855" duration="2408000" />
+      <workItem from="1769017798934" duration="3939000" />
+    </task>
+    <task id="LOCAL-00001" summary="部分接口连接整合">
+      <option name="closed" value="true" />
+      <created>1768646713438</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1768646713438</updated>
+    </task>
+    <task id="LOCAL-00002" summary="部分接口连接整合">
+      <option name="closed" value="true" />
+      <created>1768646901633</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1768646901633</updated>
+    </task>
+    <task id="LOCAL-00003" summary="部分接口连接整合">
+      <option name="closed" value="true" />
+      <created>1768647023464</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1768647023464</updated>
+    </task>
+    <task id="LOCAL-00004" summary="部分接口连接整合，修复部分bug，但仍有部分未修复">
+      <option name="closed" value="true" />
+      <created>1768667340440</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1768667340440</updated>
+    </task>
+    <task id="LOCAL-00005" summary="部分接口连接整合，修复部分bug，但仍有部分未修复">
+      <option name="closed" value="true" />
+      <created>1768667755722</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1768667755722</updated>
+    </task>
+    <task id="LOCAL-00006" summary="部分接口连接整合，修复部分bug，但仍有部分未修复">
+      <option name="closed" value="true" />
+      <created>1768735272786</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1768735272786</updated>
+    </task>
+    <task id="LOCAL-00007" summary="部分接口连接整合，修复部分bug，但仍有部分未修复">
+      <option name="closed" value="true" />
+      <created>1768735277575</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1768735277575</updated>
+    </task>
+    <task id="LOCAL-00008" summary="尽力debug了！">
+      <option name="closed" value="true" />
+      <created>1768918739146</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1768918739146</updated>
+    </task>
+    <task id="LOCAL-00009" summary="尽力debug了！">
+      <option name="closed" value="true" />
+      <created>1768919354458</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1768919354458</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="部分接口连接整合" />
+    <MESSAGE value="部分接口连接整合，修复部分bug，但仍有部分未修复" />
+    <MESSAGE value="尽力debug了！" />
+    <option name="LAST_COMMIT_MESSAGE" value="尽力debug了！" />
+  </component>
+</project>

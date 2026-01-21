@@ -1,0 +1,40 @@
+# Maven
+target/
+!target/*.jar
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# Git
+.git/
+.gitignore
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 测试文件
+src/test/
+
+# 文档
+*.md
+!README.md
+
+# 备份
+backups/
+
+# 环境配置
+.env
+.env.local
