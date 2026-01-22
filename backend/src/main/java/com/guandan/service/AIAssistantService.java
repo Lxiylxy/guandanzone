@@ -13,9 +13,9 @@ import java.util.List;
 @Service
 public class AIAssistantService {
 
-    private static final String GLM_API_URL = "https://open.bigmodel.cn/api/paas/v4/chat/completions";
-    private static final String API_KEY = "sk-faltzipnygffstanoxnrczdouvhifccqgycqovvilkxyyaym";
-    private static final String MODEL = "glm-4-flash"; // 使用更快的flash模型
+private static final String GLM_API_URL = "https://api.siliconflow.cn/v1/chat/completions";
+    private static final String API_KEY = "sk-ebqmsclwuuqtgoouaffxlzfytyvqkawouxewyrcghhyopyzo";
+    private static final String MODEL = "Qwen/Qwen2.5-7B-Instruct"; // 使用Qwen2.5对话模型
 
     private final OkHttpClient client = new OkHttpClient();
     private final ObjectMapper objectMapper = new ObjectMapper();

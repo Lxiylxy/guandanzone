@@ -104,6 +104,40 @@ public class GameLogicService {
 
         GameRoom room = rooms.computeIfAbsent(roomId, GameRoom::new);
 
+        // 从数据库中读取最新的房间级别信息，并更新到GameRoom对象中
+        try {
+            String roomNo = roomId.replace("room_", "");
+            if (roomNo.length() == 6) {
+                com.guandan.entity.Room dbRoom = roomService.getRoomByRoomNo(roomNo);
+                if (dbRoom != null) {
+                    // 更新房间级别信息
+                    room.setLevelTeamA(dbRoom.getLevelTeamA());
+                    room.setLevelTeamB(dbRoom.getLevelTeamB());
+                    // 根据级别计算级牌点数
+                    // 正确的映射关系：
+                    // 级别2→级牌2→levelCardRank=0 (因为RANKS[0] = "2")
+                    // 级别3→级牌3→levelCardRank=1 (因为RANKS[1] = "3")
+                    // 级别4→级牌4→levelCardRank=2 (因为RANKS[2] = "4")
+                    // ...
+                    // 级别14→级牌A→levelCardRank=12 (因为RANKS[12] = "A")
+                    int level = Math.max(dbRoom.getLevelTeamA(), dbRoom.getLevelTeamB());
+                    int levelCardRank;
+                    if (level == 2) {
+                        levelCardRank = 0; // 2对应levelCardRank 0
+                    } else if (level >= 3 && level <= 14) {
+                        levelCardRank = level - 2; // 3对应1, 4对应2, ..., 14对应12
+                    } else {
+                        levelCardRank = 0; // 默认打2
+                    }
+                    room.setLevelCardRank(levelCardRank);
+                    log.info("从数据库更新房间级别信息: roomId={}, levelTeamA={}, levelTeamB={}, levelCardRank={}", 
+                            roomId, dbRoom.getLevelTeamA(), dbRoom.getLevelTeamB(), levelCardRank);
+                }
+            }
+        } catch (Exception e) {
+            log.error("从数据库获取房间级别信息失败", e);
+        }
+
         // 添加玩家到房间
         if (room.addPlayer(playerId)) {
             playerToRoom.put(playerId, roomId);
@@ -718,8 +752,12 @@ public class GameLogicService {
                 gameRecordService.saveGameRecord(roomId, winnerIdLong, score, levelTeamA, levelTeamB);
                 GameWebSocketServer.broadcastGameEnd(room.getRoomId(), winnerIdLong, score, levelTeamA, levelTeamB);
                 
-                room.setStatus(GameRoom.GameStatus.FINISHED);
-                log.info("房间 {} 游戏状态设置为 FINISHED", room.getRoomId());
+                // 游戏结束后，将房间状态设置为WAITING，而不是FINISHED，以便继续显示在房间列表中
+                room.setStatus(GameRoom.GameStatus.WAITING);
+                room.resetLastPlayedCards();
+                room.resetPassCount();
+                room.clearLastHandCards();
+                log.info("房间 {} 游戏结束，状态重置为 WAITING，准备下一局", room.getRoomId());
             }
         }
     }

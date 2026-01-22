@@ -123,9 +123,11 @@ public class GameRecordService {
         try {
             com.guandan.entity.Room room = roomMapper.selectById(roomId);
             if (room != null) {
-                room.setStatus(2);
+                // 游戏结束后，保持房间状态为0（等待中），而不是设置为2（已结束）
+                // 这样房间会继续显示在房间列表中
+                room.setStatus(0);
                 roomMapper.updateById(room);
-                log.info("更新房间状态为已结束: roomId={}", roomId);
+                log.info("更新房间状态为等待中: roomId={}", roomId);
             }
         } catch (Exception e) {
             log.error("更新房间状态失败", e);
