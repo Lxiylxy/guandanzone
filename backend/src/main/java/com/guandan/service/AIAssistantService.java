@@ -14,7 +14,7 @@ import java.util.List;
 public class AIAssistantService {
 
     private static final String GLM_API_URL = "https://open.bigmodel.cn/api/paas/v4/chat/completions";
-    private static final String API_KEY = "55636e9444bb48cf8539a89a6c70a5e4.FEIPqsLqhYEftEV6";
+    private static final String API_KEY = "sk-faltzipnygffstanoxnrczdouvhifccqgycqovvilkxyyaym";
     private static final String MODEL = "glm-4-flash"; // 使用更快的flash模型
 
     private final OkHttpClient client = new OkHttpClient();
