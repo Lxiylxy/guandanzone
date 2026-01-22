@@ -1,7 +1,7 @@
 package com.guandan.controller;
 
 import com.guandan.common.Result;
-import com.guandan.service.
+import com.guandan.service.AIAssistantService;
 import com.guandan.dto.AIChatRequest;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
